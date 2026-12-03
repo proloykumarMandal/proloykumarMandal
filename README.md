@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**proloykumarMandal/proloykumarMandal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Proloy Kumar Mandal! 👋
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
+I am passionate about **Machine Learning**, **Reinforcement Learning**, and **Networking**. Currently exploring intelligent solutions for real-world network problems using Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Currently working on:** Network Traffic Control using Reinforcement Learning
+- 🌱 **Learning:** Deep Reinforcement Learning, Network Simulation (NS-3 / Mininet)
+- 💡 **Interests:** Artificial Intelligence, Data Science, Computer Networks
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python
+- **ML / RL Frameworks:** TensorFlow, PyTorch, OpenAI Gym
+- **Libraries & Tools:** NumPy, Matplotlib, Git, GitHub
+
+### 📫 Connect with Me
+- **GitHub:** [@proloykumarMandal](https://github.com)
