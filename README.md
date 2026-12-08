@@ -1,5 +1,5 @@
 
-#Hi, I'm Proloy Kumar Mandal! 👋
+# Hi, I'm Proloy Kumar Mandal! 👋
 
 #### 👨‍💻 About Me
 I am passionate about **Cybersecurity, Network Defense, and AI-Driven Networking**. Preparing for my **Master's in Cybersecurity**, I focus on building low-level security tools and intelligent network traffic systems using Python and Linux.
